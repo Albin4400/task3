@@ -1,0 +1,22 @@
+.contact-card {
+    width: 350px;
+    padding: 20px;
+    border: 2px solid #02101d;
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+h2 {
+    color: #010910;
+    font-weight: bold;
+}
+
+.form-control {
+    width: 350px;
+}
